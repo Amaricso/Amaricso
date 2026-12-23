@@ -6,11 +6,11 @@ Between 2019 and 2023, as a working student in industry, I built VBA tools for m
 
 ## Tools I built and use every day
 
-- **Backup watcher:** tells me when a scheduled backup should have run but didn't.
+- **[Backup watcher](https://github.com/Amaricso/pika-backup-watch):** tells me when a scheduled backup should have run but didn't. The link leads to a simplified version for other people's computers.
 - **Course sync:** finds new material on my university's Moodle site and copies deadlines into my notes and task list.
 - **Bluetooth audio helper:** switches the sound to newly connected headphones and reconnects them after a dropout.
 
-These tools aren't public yet. I'm cleaning them up so they also work on other people's computers, starting with the backup watcher.
+The other two tools aren't public yet, because they still depend on my own setup.
 
 ## What you can look at now: my bug reports
 
