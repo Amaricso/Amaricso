@@ -12,7 +12,7 @@ Between 2019 and 2023, as a working student in industry, I built VBA tools for m
 
 The other two tools aren't public yet, because they still depend on my own setup.
 
-## What you can look at now: my bug reports
+## My bug reports
 
 The developers have fixed all three problems:
 
