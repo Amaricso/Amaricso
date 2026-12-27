@@ -4,13 +4,14 @@ I build small tools that take over repetitive work, mostly on Linux with Python 
 
 Between 2019 and 2023, as a working student in industry, I built VBA tools for my teams: a database of production tools that loads its data from SAP with one click, and an application for finding and checking customer requests. Today I build with AI coding agents (Claude Code and Codex): I define the problem, direct the AI and test the result in daily use.
 
-## Tools I built and use every day
+## Tools I built
 
-- **[Backup watcher](https://github.com/Amaricso/pika-backup-watch):** tells me when a scheduled backup should have run but didn't. The link leads to a simplified version for other people's computers.
+- **[Photos to Google Sheets](https://github.com/Amaricso/photos-to-sheet):** an AI reads the numbers on workout photos, fixed rules refuse numbers that don't fit together, and the rest goes into a table.
+- **[Backup watcher](https://github.com/Amaricso/pika-backup-watch):** tells me when a scheduled backup should have run but didn't.
 - **Course sync:** finds new material on my university's Moodle site and copies deadlines into my notes and task list.
 - **Bluetooth audio helper:** switches the sound to newly connected headphones and reconnects them after a dropout.
 
-The other two tools aren't public yet, because they still depend on my own setup.
+I use the backup watcher, the course sync and the audio helper every day. The links lead to simplified versions for other people's computers. The course sync and the audio helper aren't public yet, because they still depend on my own setup.
 
 ## My bug reports
 
