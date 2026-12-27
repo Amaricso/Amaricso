@@ -14,10 +14,11 @@ The other two tools aren't public yet, because they still depend on my own setup
 
 ## My bug reports
 
-The developers have fixed all three problems:
+The developers have fixed these problems:
 
 - [OmaCal](https://github.com/x3me/omacal/issues/227): long task lists pushed the calendar off the screen. The developer added a limit with a "+N more" button.
 - [T3 Code](https://github.com/pingdotgg/t3code/issues/34393): switching the AI provider ran old commands from the chat again.
 - [Nucleus](https://github.com/NucleusFramework/Nucleus/issues/844): Linux notifications with an emoji in the title showed "[Invalid UTF-8]".
+- [hyprmoncfg](https://github.com/crmne/hyprmoncfg/issues/151), a monitor settings tool: the keyboard shortcuts for making everything on the screen larger or smaller didn't work on German keyboards. My report named the cause and suggested a fix, and the developer solved it the same way.
 
 Questions about my work? [Open an issue here](https://github.com/Amaricso/Amaricso/issues).
