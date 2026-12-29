@@ -6,8 +6,8 @@ Between 2019 and 2023, as a working student in industry, I built VBA tools for m
 
 ## Tools I built
 
-- **[Photos to Google Sheets](https://github.com/Amaricso/photos-to-sheet):** an AI reads the numbers on workout photos, fixed rules refuse numbers that don't fit together, and the rest goes into a table.
-- **[Backup watcher](https://github.com/Amaricso/pika-backup-watch):** tells me when a scheduled backup should have run but didn't.
+- **[Photos to Google Sheets](https://github.com/Paul-F-Dev/photos-to-sheet):** an AI reads the numbers on workout photos, fixed rules refuse numbers that don't fit together, and the rest goes into a table.
+- **[Backup watcher](https://github.com/Paul-F-Dev/pika-backup-watch):** tells me when a scheduled backup should have run but didn't.
 - **Course sync:** finds new material on my university's Moodle site and copies deadlines into my notes and task list.
 - **Bluetooth audio helper:** switches the sound to newly connected headphones and reconnects them after a dropout.
 
@@ -22,4 +22,4 @@ The developers have fixed these problems:
 - [Nucleus](https://github.com/NucleusFramework/Nucleus/issues/844): Linux notifications with an emoji in the title showed "[Invalid UTF-8]".
 - [hyprmoncfg](https://github.com/crmne/hyprmoncfg/issues/151), a monitor settings tool: the keyboard shortcuts for making everything on the screen larger or smaller didn't work on German keyboards. My report named the cause and suggested a fix, and the developer solved it the same way.
 
-Questions about my work? [Open an issue here](https://github.com/Amaricso/Amaricso/issues).
+Questions about my work? [Open an issue here](https://github.com/Paul-F-Dev/Paul-F-Dev/issues).
